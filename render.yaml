@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: production-langgraph-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: "8000"
+      - key: APP_ENV
+        value: production
+      - key: PRIMARY_MODEL
+        value: gpt-4o-mini
+      - key: FALLBACK_MODEL
+        value: gpt-4o-mini
+      - key: LANGSMITH_TRACING
+        value: "false"
+      - key: LANGSMITH_PROJECT
+        value: Production_LangGraph_API
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: LANGSMITH_API_KEY
+        sync: false
+      - key: API_ACCESS_KEY
+        sync: false

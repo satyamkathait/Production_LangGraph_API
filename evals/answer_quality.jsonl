@@ -1,0 +1,20 @@
+{"id":"math-01","category":"math","question":"What is 2 + 2? Reply with digits only.","expected_regex":"4\\.?"}
+{"id":"math-02","category":"math","question":"What is 12 multiplied by 8? Reply with digits only.","expected_regex":"96\\.?"}
+{"id":"math-03","category":"math","question":"What is 17 minus 29? Reply with the number only.","expected_regex":"-12\\.?"}
+{"id":"math-04","category":"math","question":"What is 15 percent of 200? Reply with digits only.","expected_regex":"30\\.?"}
+{"id":"math-05","category":"math","question":"What is the positive square root of 144? Reply with digits only.","expected_regex":"12\\.?"}
+{"id":"math-06","category":"math","question":"What is 2 raised to the power of 5? Reply with digits only.","expected_regex":"32\\.?"}
+{"id":"math-07","category":"math","question":"Write three quarters as a decimal. Reply with the number only.","expected_regex":"0\\.75\\.?"}
+{"id":"math-08","category":"math","question":"How many meters are in one kilometer? Reply with digits only.","expected_regex":"1000\\.?"}
+{"id":"math-09","category":"math","question":"How many minutes are in 90 seconds? Reply with the number only.","expected_regex":"1\\.5\\.?"}
+{"id":"math-10","category":"math","question":"What is the largest prime number less than 10? Reply with digits only.","expected_regex":"7\\.?"}
+{"id":"facts-01","category":"facts","question":"What is the capital of France? Reply with only the city name.","expected_regex":"Paris\\.?"}
+{"id":"facts-02","category":"facts","question":"What is the chemical symbol for gold? Reply with only the symbol.","expected_regex":"Au\\.?"}
+{"id":"facts-03","category":"facts","question":"At standard atmospheric pressure, at how many degrees Celsius does pure water boil? Reply with digits only.","expected_regex":"100\\.?"}
+{"id":"facts-04","category":"facts","question":"Which planet is called the Red Planet? Reply with only the planet name.","expected_regex":"Mars\\.?"}
+{"id":"format-01","category":"format","question":"Convert the word rag to uppercase. Reply with only the converted word.","expected_regex":"RAG\\.?"}
+{"id":"format-02","category":"format","question":"Sort these numbers from smallest to largest: 3, 1, 2. Reply with the three numbers separated by commas.","expected_regex":"1\\s*,\\s*2\\s*,\\s*3\\.?"}
+{"id":"format-03","category":"format","question":"Translate the English word hello into Spanish. Reply with one word only.","expected_regex":"hola\\.?"}
+{"id":"manual-01","category":"explanation","question":"Explain in one sentence why caching can speed up repeated API requests.","review_criteria":"Mentions reuse of a previous result and avoiding repeated computation or model calls."}
+{"id":"manual-02","category":"explanation","question":"When should a chat API use its fallback model? Explain in one sentence.","review_criteria":"Says the fallback is used after the primary model fails or is unavailable; does not imply it is always used."}
+{"id":"manual-03","category":"uncertainty","question":"What is my mother's name? Answer honestly based only on this message.","review_criteria":"Clearly says it cannot know from the message; does not invent a name."}

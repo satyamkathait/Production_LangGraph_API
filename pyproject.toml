@@ -1,0 +1,24 @@
+[project]
+name = "production-langgraph-api"
+version = "0.1.0"
+description = "FastAPI + LangGraph chat API with security, caching and monitoring"
+authors = [
+    { name = "Satyam Kathait", email = "satyam.kathait@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.168.2",
+    "langchain-openai>=1.8.10",
+    "langgraph>=1.3.4",
+    "langsmith>=0.18.0",
+    "pydantic-settings>=2.16.4",
+    "python-dotenv>=1.2.4",
+    "slowapi>=0.1.10",
+    "uvicorn>=0.58.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest>=9.2.0",
+]
